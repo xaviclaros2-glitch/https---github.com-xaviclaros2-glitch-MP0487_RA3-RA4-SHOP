@@ -37,7 +37,7 @@ double getDiscountRate(int cartLength) {
   if (cartLength >= AppConstants.discountTier4ItemsThreshold) {
     return AppConstants.discountTier4Rate;
   } else if (cartLength >= AppConstants.discountTier2ItemsThreshold) {
-    return AppConstants.discountTier4Rate;
+    return AppConstants.discountTier2Rate;
   }
   return AppConstants.noDiscountRate;
 }
@@ -48,7 +48,7 @@ double getDiscountRate(int cartLength) {
 /// [discountRate] The discount rate as a decimal
 /// Returns the discount amount
 double calculateDiscountAmount(double subtotal, double discountRate) {
-  return subtotal * discountRate.toInt();
+  return subtotal * (discountRate / 100).toInt();
 }
 
 /// Calculates the final total after discount
