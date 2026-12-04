@@ -5,7 +5,7 @@ class AppConstants {
   static const String mainMenuTitle = '--- MY MENU ---';
   static const String menuOption1 = '1. View Product Catalog';
   static const String menuOption2 = '2. Add Item to Cart';
-  static const String menuOption3 = '3. Display';
+  static const String menuOption3 = '3. Display1';
   static const String menuOption4 = '4. Checkout & Exit';
   static const String menuOption5 = '5. Cancel & Exit';
   static const String menuPrompt = 'Please select an option (1-5): ';
