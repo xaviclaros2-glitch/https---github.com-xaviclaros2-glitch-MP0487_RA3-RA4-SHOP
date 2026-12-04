@@ -2,7 +2,7 @@
 class AppConstants {
   // ===== Welcome & Main Menu Messages =====
   static const String welcomeMessage = '=== Welcome to the mediamarkt Shop ===';
-  static const String mainMenuTitle = '--- MAIN MENU ---';
+  static const String mainMenuTitle = '--- MY MENU ---';
   static const String menuOption1 = '1. View Product Catalog';
   static const String menuOption2 = '2. Add Item to Cart';
   static const String menuOption3 = '3. View Current Cart';
